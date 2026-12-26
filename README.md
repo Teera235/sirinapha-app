@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="SIRINAPHA app: Thai first, mobile first marine decision map" width="100%">
+  <img src="docs/images/coast.jpg" alt="The Samut Sakhon coast and the Gulf of Thailand from Sentinel-2, January 2025" width="100%">
 </p>
+<p align="center"><sub>The water this app is for: the Samut Sakhon coast from a real Sentinel-2 image.</sub></p>
 
 <p align="center">
   <img alt="React 19" src="https://img.shields.io/badge/react-19-222222?style=flat-square">
@@ -11,7 +12,7 @@
 
 <p align="center">
   <b>The map a fisher opens before leaving the pier: wind, waves, tide and the moon on one screen, in Thai.</b><br>
-  Frontend demo for <a href="https://github.com/Teera235/SIRINAPHA">SIRINAPHA</a>. Runs on deterministic sample data.
+  Frontend demo for <a href="https://github.com/Teera235/sirinapha-platform">SIRINAPHA</a>. Runs on deterministic sample data.
 </p>
 
 ---
@@ -23,6 +24,8 @@ The SIRINAPHA backend produces scores and alerts. Fishers also need to look at t
 This app is the other way round. Thai first, designed for a 360 pixel phone screen, and usable offline once the data is saved.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="SIRINAPHA app: Thai first, mobile first marine decision map" width="100%">
 
 ![One MapLibre map with shared layers, local storage and an offline service worker. Diagram by the author.](docs/images/architecture.png)
 
